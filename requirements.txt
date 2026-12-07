@@ -1,0 +1,3 @@
+dawdreamer>=0.8
+numpy
+soundfile

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.bin
+*.csv
+notes/
+out/
+paths.json
